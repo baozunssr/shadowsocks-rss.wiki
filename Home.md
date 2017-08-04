@@ -1,7 +1,5 @@
 主页：https://breakwa11.github.io/
-
 Wiki：https://github.com/Ssrbackup/shadowsocks-rss/wiki
-
 ZeroNet主页：shadowsocksr.bit
 ShadowsocksR主要分支：SSR C#, SSR python manyuser, SSR-libev
 Android APP: SSR-android
